@@ -1,0 +1,468 @@
+<html>
+<head>
+<title>TestNG:  Default test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Default test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>0/8/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Apr 02 18:11:49 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>1 seconds (1134 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testrunner.Githubrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner.Githubrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Update repository description", "GitHub Repository CRUD Operations"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I update repository {string} with description {string}&quot;)
+public void i_update_repository_with_description(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:27)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1116197959", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1116197959'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I update repository {string} with description {string}&quot;)
+public void i_update_repository_with_description(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:27)
+</pre></div></td>
+<td>0</td>
+<td>testrunner.Githubrunner@1a75e76a</td></tr>
+<tr>
+<td title='testrunner.Githubrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner.Githubrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Create repository with name and description", "GitHub Repository CRUD Operations"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I create a repository with name {string} and description {string}&quot;)
+public void i_create_a_repository_with_name_and_description(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the repository name should be {string}&quot;)
+public void the_repository_name_should_be(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:4)
+</pre></div><a href='#' onClick='toggleBox("stack-trace810196347", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace810196347'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I create a repository with name {string} and description {string}&quot;)
+public void i_create_a_repository_with_name_and_description(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the repository name should be {string}&quot;)
+public void the_repository_name_should_be(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:4)
+</pre></div></td>
+<td>0</td>
+<td>testrunner.Githubrunner@1a75e76a</td></tr>
+<tr>
+<td title='testrunner.Githubrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner.Githubrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Update repository description", "GitHub Repository CRUD Operations"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I update repository {string} with description {string}&quot;)
+public void i_update_repository_with_description(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:27)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1982876486", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1982876486'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I update repository {string} with description {string}&quot;)
+public void i_update_repository_with_description(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:27)
+</pre></div></td>
+<td>0</td>
+<td>testrunner.Githubrunner@1a75e76a</td></tr>
+<tr>
+<td title='testrunner.Githubrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner.Githubrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Get repository", "GitHub Repository CRUD Operations"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I fetch repository {string}&quot;)
+public void i_fetch_repository(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:16)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1921553024", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1921553024'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I fetch repository {string}&quot;)
+public void i_fetch_repository(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:16)
+</pre></div></td>
+<td>0</td>
+<td>testrunner.Githubrunner@1a75e76a</td></tr>
+<tr>
+<td title='testrunner.Githubrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner.Githubrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Delete repository", "GitHub Repository CRUD Operations"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I delete repository {string}&quot;)
+public void i_delete_repository(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:38)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1315795813", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1315795813'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I delete repository {string}&quot;)
+public void i_delete_repository(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:38)
+</pre></div></td>
+<td>0</td>
+<td>testrunner.Githubrunner@1a75e76a</td></tr>
+<tr>
+<td title='testrunner.Githubrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner.Githubrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Get repository", "GitHub Repository CRUD Operations"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I fetch repository {string}&quot;)
+public void i_fetch_repository(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:16)
+</pre></div><a href='#' onClick='toggleBox("stack-trace78265654", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace78265654'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I fetch repository {string}&quot;)
+public void i_fetch_repository(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:16)
+</pre></div></td>
+<td>0</td>
+<td>testrunner.Githubrunner@1a75e76a</td></tr>
+<tr>
+<td title='testrunner.Githubrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner.Githubrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Create repository with name and description", "GitHub Repository CRUD Operations"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I create a repository with name {string} and description {string}&quot;)
+public void i_create_a_repository_with_name_and_description(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the repository name should be {string}&quot;)
+public void the_repository_name_should_be(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:4)
+</pre></div><a href='#' onClick='toggleBox("stack-trace68217166", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace68217166'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I create a repository with name {string} and description {string}&quot;)
+public void i_create_a_repository_with_name_and_description(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the repository name should be {string}&quot;)
+public void the_repository_name_should_be(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:4)
+</pre></div></td>
+<td>0</td>
+<td>testrunner.Githubrunner@1a75e76a</td></tr>
+<tr>
+<td title='testrunner.Githubrunner.runScenario()'><b>runScenario</b><br>Test class: testrunner.Githubrunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Delete repository", "GitHub Repository CRUD Operations"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I delete repository {string}&quot;)
+public void i_delete_repository(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:38)
+</pre></div><a href='#' onClick='toggleBox("stack-trace13918250", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace13918250'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;GitHub Base URI is set&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;GitHub Base URI is set&quot;)
+public void git_hub_base_uri_is_set() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I delete repository {string}&quot;)
+public void i_delete_repository(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the response status should be {int}&quot;)
+public void the_response_status_should_be(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.GitHub Base URI is set(file:///C:/Users/aksha/eclipse-workspace/week4_Cucumber_Framework/src/test/java/feature/github.feature:38)
+</pre></div></td>
+<td>0</td>
+<td>testrunner.Githubrunner@1a75e76a</td></tr>
+</table><p>
+</body>
+</html>
